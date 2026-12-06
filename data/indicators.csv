@@ -1,0 +1,7 @@
+indicator_id,name,short_name,unit
+108,Under 75 mortality rate from all causes,All causes,"per 100,000"
+40401,Under 75 mortality rate from cardiovascular disease,Cardiovascular disease,"per 100,000"
+40501,Under 75 mortality rate from cancer,Cancer,"per 100,000"
+40601,Under 75 mortality rate from liver disease,Liver disease,"per 100,000"
+40701,Under 75 mortality rate from respiratory disease,Respiratory disease,"per 100,000"
+93721,Under 75 mortality rate from causes considered preventable,Causes considered preventable,"per 100,000"
